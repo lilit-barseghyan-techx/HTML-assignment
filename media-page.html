@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Media and External Content Page</title>
+  </head>
+  <body>
+    <h1>Embedding Media and External Content</h1>
+
+    <!-- 1. Regular Image (public URL so it works without local files) -->
+    <section>
+      <h2>Image Example</h2>
+      <img
+        src="Images/Paris.png"
+        alt="Paris, France"
+        title="Eiffel Tower"
+        width="500"
+      />
+    </section>
+
+    <!-- 2. Responsive Image using <picture> (media uses max/min widths) -->
+    <section>
+      <h2>Responsive Image Example</h2>
+      <picture>
+        <source
+          media="(max-width: 600px)"
+          srcset="
+            https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600
+          "
+        />
+        <source
+          media="(min-width: 601px)"
+          srcset="
+            https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200
+          "
+        />
+        <img
+          src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200"
+          alt="A scenic mountain view"
+          title="Responsive Mountain Image"
+          width="500"
+        />
+      </picture>
+    </section>
+
+    <!-- 3. Embedded Video using <video> (MP4) -->
+    <section>
+      <h2>Embedded Video with Controls</h2>
+      <video width="600" controls>
+        <source
+          src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+          type="video/mp4"
+        />
+        <source
+          src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.ogv"
+          type="video/ogg"
+        />
+        Your browser does not support the video tag.
+      </video>
+      <p>
+        A sample video with playback controls.
+      </p>
+    </section>
+
+    <!-- 4. YouTube Video Embed (I Want It That Way) -->
+    <section>
+      <h2>YouTube Video</h2>
+      <iframe
+        src="https://www.youtube.com/embed/4fndeDfaWCg"
+        title="Backstreet Boys - I Want It That Way"
+        width="560"
+      ></iframe>
+    </section>
+
+    <!-- 5. Google Map -->
+    <section>
+      <h2>Google Map Armenian National Opera and Ballet Theatre, Yerevan</h2>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3062.0000000000005!2d44.5150000000000!3d40.1850000000000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4041fc1d8abfb06b%3A0x0!2sArmenian%20National%20Opera%20and%20Ballet%20Theatre!5e0!3m2!1sen!2sam!4v0!5m2!1sen!2sam"
+        title="Map of Armenian National Opera and Ballet Theatre, Yerevan"
+        width="600"
+      >
+      </iframe>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Media Page</p>
+    </footer>
+  </body>
+</html>
